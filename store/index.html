@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="NonProfWil — Community merch &amp; digital resources storefront connected for e-commerce integration testing.">
+  <title>NonProfWil Store | Community Merch &amp; Digital Resources</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="store.css">
+  <script src="../assets/js/main.js" defer></script>
+  <script src="store.js" defer></script>
+  <!-- OMNISEND_SNIPPET_START -->
+  <!-- Paste your Omnisend JavaScript snippet here once Step 3 completes -->
+  <!-- OMNISEND_SNIPPET_END -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">NP</span>
+        <span>NonProfWil</span>
+      </a>
+
+      <nav aria-label="Store navigation">
+        <ul class="nav-links">
+          <li><a href="#catalog">Catalog</a></li>
+          <li><a href="#cart">Cart (<span id="nav-cart-count">0</span>)</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+          <li><a href="../">Portfolio</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="btn btn-sm" aria-label="Cycle color theme between Auto, Dark, and Light">Theme: Auto</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="section store-hero">
+      <div class="container">
+        <div class="status-row">
+          <span class="badge badge-success">NonProfWil Storefront</span>
+          <span class="badge badge-accent">Custom / API Integration Ready</span>
+        </div>
+        <h1>NonProfWil Community Store</h1>
+        <p class="store-lead">
+          Digital study guides, community stickers, and workshop resources supporting open cybersecurity learning.
+        </p>
+      </div>
+    </section>
+
+    <section id="catalog" class="section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <h2 id="catalog-heading">Featured Items</h2>
+        <div class="product-grid">
+          <article class="card product-card" data-product-id="npw-guide-001" data-product-price="15.00">
+            <h3>AppSec Checklist Handbook (PDF)</h3>
+            <p class="product-desc">Practical authorization, session, and API hardening checklist for student developers.</p>
+            <p class="product-price">$15.00</p>
+            <button type="button" class="btn btn-primary add-to-cart" data-id="npw-guide-001" data-title="AppSec Checklist Handbook (PDF)" data-price="15.00">
+              Add to cart
+            </button>
+          </article>
+
+          <article class="card product-card" data-product-id="npw-pack-002" data-product-price="8.00">
+            <h3>NonProfWil Vinyl Sticker Pack</h3>
+            <p class="product-desc">Set of 5 matte weatherproof laptop stickers designed by community contributors.</p>
+            <p class="product-price">$8.00</p>
+            <button type="button" class="btn btn-primary add-to-cart" data-id="npw-pack-002" data-title="NonProfWil Vinyl Sticker Pack" data-price="8.00">
+              Add to cart
+            </button>
+          </article>
+
+          <article class="card product-card" data-product-id="npw-lab-003" data-product-price="25.00">
+            <h3>Cloud IAM Lab Starter Kit</h3>
+            <p class="product-desc">Self-paced lab templates and reference notes for cloud identity review workflows.</p>
+            <p class="product-price">$25.00</p>
+            <button type="button" class="btn btn-primary add-to-cart" data-id="npw-lab-003" data-title="Cloud IAM Lab Starter Kit" data-price="25.00">
+              Add to cart
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cart" class="section" aria-labelledby="cart-heading">
+      <div class="container">
+        <div class="card cart-panel">
+          <h2 id="cart-heading">Shopping Cart</h2>
+          <ul id="cart-items" class="cart-list">
+            <li class="cart-empty">Your cart is currently empty.</li>
+          </ul>
+          <div class="cart-footer">
+            <p class="cart-total">Total: <strong id="cart-total">$0.00</strong></p>
+            <button type="button" id="clear-cart" class="btn">Clear cart</button>
+          </div>
+          <p id="cart-status" class="status-msg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="card form-panel">
+          <h2 id="newsletter-heading">Join the NonProfWil Newsletter</h2>
+          <p class="form-intro">Receive updates on new study guides, community workshops, and digital releases.</p>
+
+          <form id="newsletter-form" action="#newsletter" method="POST" aria-labelledby="newsletter-heading" novalidate>
+            <div class="field-group">
+              <label for="subscriber-name">Full name</label>
+              <input
+                type="text"
+                id="subscriber-name"
+                name="name"
+                autocomplete="name"
+                enterkeyhint="next"
+                maxlength="100"
+              >
+            </div>
+
+            <div class="field-group">
+              <label for="subscriber-email">Email address <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="subscriber-email"
+                name="email"
+                inputmode="email"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="done"
+                aria-describedby="email-hint email-error"
+                required
+              >
+              <span id="email-hint" class="field-hint">We only send occasional store and resource updates.</span>
+              <span id="email-error" class="field-error" role="alert"></span>
+            </div>
+
+            <button type="submit" id="subscribe-btn" class="btn btn-primary">Subscribe to updates</button>
+            <p id="form-status" class="status-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 NonProfWil &bull; Hosted on GitHub Pages (<a href="../">Back to Portfolio</a>)</p>
+    </div>
+  </footer>
+</body>
+</html>
